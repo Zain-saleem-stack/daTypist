@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaTypist</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="TitleBar">
+        <img class="logo-keyboard" src="logoKey.png">
+        <div class="name-info">
+            <p class="madeByUser">Made By Zain</p>
+            <p class="siteName">DaTypist</p>
+        </div>
+        <div class="info-bar">
+            <button class="keyboard-button"><img src="keyboard.png"></button>
+            <button class="info-button"><img src="info.png"></button>
+        </div>
+    </div>
+
+    <div class="wpm-bar">
+        <p class="WPM">WPM:</p>
+        <p class="accuracy">Accuracy:</p>
+    </div>
+
+    <div class="time-select-bar">
+        <button class="btn" data-time="15">15</button>
+        <button class="btn" data-time="30">30</button>
+        <button class="btn" data-time="60">60</button>
+        <button class="btn" data-time="120">120</button>
+    </div>
+
+    <div class="timer">30</div>
+    <div class="word-box"></div>
+
+    <script src="words.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
